@@ -1,0 +1,4 @@
+pyserial>=3.5
+PyQt6>=6.4
+# Optional, nur zum Kompilieren von .fap-Apps (besser per pipx installieren):
+# ufbt
